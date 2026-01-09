@@ -1,16 +1,27 @@
 ## Hi there 👋
 
-<!--
-**Nourhanshaban78/Nourhanshaban78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Who am I?
 
-Here are some ideas to get you started:
+I’m Nourhan Shaban, an ASP.NET Backend Developer with experience in building secure, scalable APIs using ASP.NET Core and SQL Server, with a background in Laravel backend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 What am I currently working on?
+
+I’m focused on developing ASP.NET Core Web APIs using Clean Architecture, Repository & Unit of Work patterns, and implementing JWT authentication and role-based authorization.
+
+🛠️ What tools do I use?
+
+Backend: C#, ASP.NET Core, Entity Framework Core, LINQ
+
+Databases: SQL Server, MySQL, Firebase
+
+Frontend (basic): HTML, Bootstrap, JavaScript, ASP.NET MVC
+
+Other: Git, SOLID Principles, Dependency Injection
+
+📫 How to reach me?
+
+Email: nourhanshaban331@gmail.com
+
+GitHub: github.com/Nourhanshaban78
+
+LinkedIn: linkedin.com/in/nourhan-shaban-734757274
