@@ -1,19 +1,34 @@
-## Hi there 👋
 
-I’m Nourhan Shaban, an ASP.NET Backend Developer with experience in building secure, scalable APIs using ASP.NET Core and SQL Server, with a background in Laravel backend development.
+I'm **Nourhan Shaban**, an **AI Engineer and Backend Developer** with experience in building backend applications using **ASP.NET Core (.NET) and Laravel**. I'm passionate about developing intelligent solutions by combining Artificial Intelligence with scalable and secure backend systems.
 
-I’m focused on developing ASP.NET Core Web APIs using Clean Architecture, Repository & Unit of Work patterns, and implementing JWT authentication and role-based authorization.
+### 💻 Backend Development
+- Building RESTful APIs using ASP.NET Core Web API.
+- Applying Clean Architecture, Repository Pattern, and Unit of Work.
+- Implementing JWT Authentication and Role-Based Authorization.
+- Working with Entity Framework Core, LINQ, and SQL Server.
+- Exploring Microservices Architecture and Docker.
 
-Backend: C#, ASP.NET Core, Entity Framework Core, LINQ
+### 🤖 AI & Machine Learning
+- Developing Machine Learning and Deep Learning models.
+- Building image classification models using Convolutional Neural Networks (CNNs).
+- Working with data preprocessing, analysis, and model evaluation.
 
-Databases: SQL Server, MySQL, Firebase
+### 🛠️ Technologies & Tools
 
-Frontend (basic): HTML, Bootstrap, JavaScript, ASP.NET MVC
+**Backend:** C#, ASP.NET Core, Entity Framework Core, Laravel, LINQ, ASP.NET MVC
 
-Other: Git, SOLID Principles, Dependency Injection,Clean Architectures
+**AI & Machine Learning:** Python, TensorFlow, Keras, Scikit-learn
 
-Email: nourhanshaban331@gmail.com
+**Data Processing:** NumPy, Pandas
 
-GitHub: github.com/Nourhanshaban78
+**Databases:** SQL Server, MySQL, Firebase
 
-LinkedIn: linkedin.com/in/nourhan-shaban-734757274
+**DevOps & Architecture:** Docker, Microservices, Clean Architecture, Dependency Injection, SOLID Principles
+
+**Other:** Git, HTML, Bootstrap, JavaScript
+
+### 📫 Contact Me
+- **Email:** nourhanshaban331@gmail.com
+- **GitHub:** [Nourhanshaban78](https://github.com/Nourhanshaban78)
+- **LinkedIn:** [Nourhan Shaban](https://linkedin.com/in/nourhan-shaban-734757274)
+
